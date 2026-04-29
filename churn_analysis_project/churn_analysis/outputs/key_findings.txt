@@ -1,0 +1,25 @@
+
+╔══════════════════════════════════════════════════════════════════╗
+║        CUSTOMER CHURN ANALYSIS  |  KEY FINDINGS REPORT          ║
+╠══════════════════════════════════════════════════════════════════╣
+║  Dataset       : 7,043 telecom customers                      ║
+║  Overall Churn : 30.7%  (2,159 customers)                  ║
+╠══════════════════════════════════════════════════════════════════╣
+║  FINDING 1  |  Contract type is the strongest churn signal       ║
+║  Month-to-month churn rate ≈ 42%  vs  Two-year ≈ 3%             ║
+║                                                                  ║
+║  FINDING 2  |  Early tenure = high churn risk                    ║
+║  0-3 month cohort shows the steepest churn rate (~55%)           ║
+║                                                                  ║
+║  FINDING 3  |  High charges amplify churn                        ║
+║  Premium tier (>$75/mo) churn rate is 2× the low tier           ║
+║                                                                  ║
+║  FINDING 4  |  17.5% of all churned users are               ║
+║  month-to-month customers with ≤3 months of tenure              ║
+║  → Recommendation: Deploy early engagement strategies            ║
+║    (onboarding calls, loyalty discounts, annual plan nudges)     ║
+║    within the first 90 days of customer acquisition             ║
+║                                                                  ║
+║  FINDING 5  |  Electronic check payers churn at ~45%            ║
+║  → Incentivise auto-payment setup at onboarding                  ║
+╚══════════════════════════════════════════════════════════════════╝
